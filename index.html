@@ -1,14 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Rudra Chaudhari builds full-stack applications and workflow automation in Gandhinagar, India.">
+  <title>Rudra Chaudhari — Software Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-    
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap header">
+    <a class="brand" href="#top" aria-label="Rudra Chaudhari, home">RC<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="github" href="https://github.com/Rudyeeh">GitHub</a>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="intro">
+      <div class="intro">
+        <p class="eyebrow"><span></span> Software developer / Gujarat, India</p>
+        <h1 id="intro">Rudra<br>Chaudhari<span>.</span></h1>
+        <p class="lede">I build software that takes repetitive work off people’s desks.</p>
+        <div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="mailto:connectwirudra@gmail.com">Email me</a></div>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <canvas id="field"></canvas>
+        <span class="visual-top">WORKFLOW / SIGNAL</span>
+        <div class="visual-bottom"><span>INPUT</span><span>PROCESS</span><span>OUTPUT</span></div>
+      </div>
+      <div class="hero-footer"><span>Full-stack development &amp; automation</span><span>Gandhinagar · India</span></div>
+    </section>
+
+    <section id="work" class="wrap section">
+      <h2>Selected work<span>.</span></h2>
+      <article class="featured">
+        <div class="feature-copy">
+          <p class="eyebrow">Administrative software</p>
+          <h3>Paybill<br>Management System</h3>
+          <p>Digitized paybill processing and automated report generation for district offices across Gujarat.</p>
+          <ul class="tags" aria-label="Technologies"><li>Java</li><li>JSP</li><li>MySQL</li><li>JasperReports</li></ul>
+          <details><summary>How it works</summary><p>I implemented the application logic, database operations, and automated reporting. Staff can process paybills digitally and generate reports with less manual effort.</p></details>
+        </div>
+        <div class="impact">
+          <div class="impact-grid" aria-hidden="true"></div>
+          <strong>50<span>+</span></strong>
+          <p>offices using the system across Gujarat</p>
+        </div>
+      </article>
+      <div class="project-grid">
+        <article class="project">
+          <div class="mini auth" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="eyebrow">Full-stack development</p>
+          <h3>Login &amp; signup</h3>
+          <p>A MERN application that restricts its product list to signed-in users.</p>
+          <ul class="tags" aria-label="Technologies"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+          <details><summary>How it works</summary><p>Registration and login establish identity. The backend hashes passwords with bcrypt, validates input with Joi, and uses JSON Web Tokens to authorize access.</p></details>
+        </article>
+        <article class="project">
+          <div class="mini automate" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="eyebrow">Workflow automation</p>
+          <h3>Process automation</h3>
+          <p>Python tools for Excel workflows, desktop data entry, browser forms, and document processing.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Pandas</li><li>Selenium</li><li>Tesseract</li></ul>
+          <details><summary>How it works</summary><p>I automated spreadsheet tasks with Pandas, desktop interactions with PyAutoGUI, and browser form filling with Selenium. I also used Tesseract to extract text from documents.</p></details>
+        </article>
+      </div>
+    </section>
+    <section id="about" class="wrap section about">
+      <h2>About me<span>.</span></h2>
+      <div>
+        <p class="about-copy">I’m a computer science engineering student interested in full-stack development, enterprise software, and process automation.</p>
+        <p>Outside of software development, I make AI-assisted animated videos and digital content that have reached 50K+ views across social platforms.</p>
+        <div class="education"><p class="eyebrow">Education · 2024–2028</p><h3>B.Tech in Computer Science &amp; Engineering</h3><p>New L J Institute of Engineering &amp; Technology</p></div>
+        <ul class="tags" aria-label="Skills"><li>Java</li><li>Python</li><li>JavaScript</li><li>SQL</li><li>React</li><li>.NET</li><li>REST APIs</li><li>Git</li></ul>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Have a project or opportunity in mind?</p>
+        <div class="actions"><a class="button primary" href="mailto:connectwirudra@gmail.com">Email me</a><a class="button" href="https://github.com/Rudyeeh">Find me on GitHub</a></div>
+        <footer><span>Rudra Chaudhari</span><a href="#top">Back to top</a></footer>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

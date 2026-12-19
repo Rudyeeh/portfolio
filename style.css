@@ -48,6 +48,10 @@ h1 { font-size: clamp(3.6rem, 8.8vw, 9.2rem); line-height: .84; font-weight: 830
 h2 { font-size: clamp(3rem, 6.4vw, 6rem); line-height: .95; letter-spacing: -.078em; margin-bottom: .45em; }
 .featured, .project { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .featured { display: grid; grid-template-columns: 1.2fr 1fr; }
+.shelf { margin-top: 1rem; scroll-margin-top: 5rem; align-items: center; }
+.shelf-demo { min-width: 0; padding: 1.25rem; }
+.shelf-demo video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 5px; }
+.shelf-demo a { display: inline-block; margin-top: .85rem; color: var(--accent); font-size: .9rem; }
 .feature-copy, .project { padding: clamp(1.25rem, 3.4vw, 3.25rem); }
 h3 { font-size: clamp(1.8rem, 3.85vw, 3.7rem); line-height: 1; letter-spacing: -.065em; margin-block: .35em .3em; }
 .featured p:not(.eyebrow), .project p:not(.eyebrow), .about p:not(.eyebrow), .contact p { color: var(--muted); line-height: 1.6; max-width: 57ch; }

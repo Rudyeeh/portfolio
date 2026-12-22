@@ -3,17 +3,17 @@
 <title>Paybill · Monthly register</title>
 <link rel="stylesheet" href="style.css">
 <header><div><b><i>₹</i> Paybill</b><span>Sample workspace</span><button id="reset">Reset demo</button></div></header>
-<main>
-<section><div><small>PAYROLL / MONTHLY REGISTER</small><h1>Monthly paybill</h1></div>
+<div class="workspace"><aside><small>WORKSPACE</small><nav id="modules"></nav><div class="note">Sample data<br>Saved on this device</div></aside><main>
+<section><div><small>BILL PROCESSING</small><h1 id="heading">Monthly paybill</h1></div>
 <input aria-label="Month" type="month" id="month" value="2026-12" min="2020-01" max="2035-12"><select id="office" aria-label="Office"><option>Central</option><option>West</option><option>East</option></select></section>
 <div id="summary"></div>
 <article>
 <section><strong id="statusLabel"></strong><span id="hint"></span><button hidden id="back">Return to draft</button><button class="primary" id="next"></button></section>
 <section><input id="search" type="search" placeholder="Search name or ID" aria-label="Search employees"><button id="add">+ Employee</button><button id="csv">Export CSV ↓</button></section>
-<div class="scroll"><table><thead><tr><th>Employee<th>Days<th>Basic earned<th>Allowances<th>Deductions<th>Net pay<th>Actions</thead><tbody id="rows"></tbody></table></div>
+<div class="scroll"><table><thead id="columns"><tr><th>Employee<th>Days<th>Basic earned<th>Allowances<th>Deductions<th>Net pay<th>Actions</thead><tbody id="rows"></tbody></table></div>
 </article>
 <p>Use fictional data only. Changes stay in this browser for the selected month and office. CSV includes the full register.</p>
-<details><summary>How is pay calculated?</summary><p>Illustrative rates only. Basic pay is prorated by calendar days. Dearness and housing allowances are 50% and 10% of earned basic. The provident fund contribution is 10% of earned basic plus dearness allowance combined. Each component rounds to whole rupees. Tax and other deductions are entered separately.</p></details>
-</main>
-<dialog><form><div id="content"></div><section><button type="button" id="closeBtn">Close</button><button class="primary" id="save"></button></section></form></dialog>
+<details id="rates"><summary>How is pay calculated?</summary><p>Illustrative rates only. Basic and grade pay are prorated by calendar days. Dearness and housing allowances are 50% and 10% of earned basic plus grade pay. The provident fund contribution is 10% of earned basic plus grade pay and dearness allowance combined. Each component rounds to whole rupees. Tax and other deductions are entered separately.</p></details>
+</main></div>
+<dialog aria-label="Bill details"><form><div id="content"></div><section><button type="button" id="closeBtn">Close</button><button class="primary" id="save"></button></section></form></dialog>
 <script src="app.js"></script></html>
